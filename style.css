@@ -19,14 +19,10 @@ body {
   padding: 65px 35px;
   overflow: hidden;
   text-align: center;
-  background:
-    radial-gradient(ellipse at 15% 20%, #ffffff70, transparent 35%),
-    radial-gradient(ellipse at 85% 75%, #d9c9ae55, transparent 40%),
-    #f2eadb;
-  border: 1px solid #b7a58b;
-  box-shadow: 0 12px 45px #44352b30;
-}
-
+background:
+  radial-gradient(ellipse at 10% 15%, #ffffff80, transparent 35%),
+  radial-gradient(ellipse at 90% 85%, #c9b99d55, transparent 40%),
+  linear-gradient(135deg, #f5eddf, #e9dfce, #f4eadb);
 .scrapbook::before,
 .scrapbook::after {
   content: "✿  ❀";
