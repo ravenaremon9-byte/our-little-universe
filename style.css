@@ -239,3 +239,14 @@ button:hover {
   opacity: .75;
   transform: rotate(15deg);
 }
+.station-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 599 / 381;
+  object-fit: contain;
+  border: 5px solid #fffaf0;
+  box-shadow: 0 3px 12px #51404a25;
+  margin: 18px auto;
+  transform: rotate(-1deg);
+}
