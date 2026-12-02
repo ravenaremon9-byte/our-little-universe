@@ -19,10 +19,17 @@ body {
   padding: 65px 35px;
   overflow: hidden;
   text-align: center;
-background:
-  radial-gradient(ellipse at 10% 15%, #ffffff80, transparent 35%),
-  radial-gradient(ellipse at 90% 85%, #c9b99d55, transparent 40%),
-  linear-gradient(135deg, #f5eddf, #e9dfce, #f4eadb);
+
+  background:
+    radial-gradient(ellipse at 10% 15%, #ffffff80, transparent 35%),
+    radial-gradient(ellipse at 90% 85%, #c9b99d55, transparent 40%),
+    linear-gradient(135deg, #f5eddf, #e9dfce, #f4eadb);
+
+  border: 1px solid #b7a58b;
+  outline: 1px solid #c9b99d;
+  outline-offset: -10px;
+  box-shadow: 0 12px 45px #44352b30;
+}
 .scrapbook::before,
 .scrapbook::after {
   content: "✿  ❀";
