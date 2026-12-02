@@ -1,47 +1,47 @@
-* {
-  box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Little Universe ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scrapbook">
+    <div class="top-decoration">✿ ❀ ✿</div>
 
-body {
-  margin: 0;
-  min-height: 100vh;
-  background: #eee5d6;
-  color: #542f3b;
-  font-family: Georgia, serif;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 24px;
-}
+    <p class="chapter">CHAPTER 01 · OUR LITTLE SECRET</p>
 
-main {
-  width: min(100%, 1100px);
-  min-height: 80vh;
-  padding: 70px 30px;
-  background: #f7f0e5;
-  border: 1px solid #b9a58e;
-  outline: 8px solid #eee5d6;
-  box-shadow: 0 12px 40px #604b3b22;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-}
+    <h1>Before you enter...</h1>
+    <p class="intro">There's a little secret waiting for you.</p>
 
-h1 {
-  font-size: clamp(36px, 5vw, 64px);
-  font-weight: normal;
-  color: #526b82;
-}
+    <section class="memory-postcard">
+      <div class="postcard-stamp">♡</div>
+      <p class="postcard-label">A LITTLE PLACE, A BIG MEMORY</p>
+      <h2>MAR GIRGIS</h2>
+      <p class="postcard-line">METRO STATION · LINE 1</p>
+      <p class="postcard-caption">A place that became ours ♡</p>
+    </section>
 
-h2 {
-  font-size: clamp(28px, 4vw, 42px);
-  font-weight: normal;
-  color: #753e4c;
-}
+    <section class="password-section">
+      <h2>Our Little Secret</h2>
+      <p>When did our story begin?</p>
+      <input type="password" id="password" autocomplete="off">
+      <button id="enterButton">UNLOCK OUR STORY</button>
+      <p id="message"></p>
+      <button id="hintButton">Need a hint?</button>
+      <p id="hintText"></p>
+    </section>
 
-p {
-  font-size: 18px;
-  line-height: 1.8;
-}
+    <section id="envelope" hidden>
+      <div class="envelope-icon">✉</div>
+      <p>A little something for you...</p>
+      <button id="openEnvelope">OPEN YOUR LETTER</button>
+    </section>
+
+    <div class="bottom-decoration">♡ ✿ ♡</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
