@@ -176,20 +176,24 @@ input:focus {
 }
 
 button {
-  padding: 13px 28px;
-  margin: 8px;
-  background: #526b82;
-  border: 1px solid #526b82;
+  padding: 14px 30px;
+  margin: 10px;
+  background: #753e4c;
+  border: 1px solid #753e4c;
   color: #fffaf0;
   font-family: Georgia, serif;
+  font-size: 12px;
   letter-spacing: 2px;
   cursor: pointer;
-  transition: .3s;
+  box-shadow: 0 4px 10px #753e4c30;
+  transition: all .3s ease;
 }
 
 button:hover {
-  background: #753e4c;
-  border-color: #753e4c;
+  background: #8b5360;
+  border-color: #8b5360;
+  box-shadow: 0 6px 16px #753e4c45;
+  transform: translateY(-2px);
 }
 
 #hintButton {
