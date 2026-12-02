@@ -80,13 +80,20 @@ h1 {
 
 .memory-postcard {
   position: relative;
-  width: min(90%, 390px);
-  margin: 40px auto;
-  padding: 22px;
+  width: min(90%, 430px);
+  margin: 45px auto;
+  padding: 25px 22px 18px;
   background: #fffaf0;
   border: 1px solid #c6b69e;
-  box-shadow: 3px 7px 17px #51404a25;
+  box-shadow:
+    3px 7px 17px #51404a25,
+    0 0 0 5px #e9dfce;
   transform: rotate(-2deg);
+  transition: transform .4s ease;
+}
+
+.memory-postcard:hover {
+  transform: rotate(0deg) translateY(-3px);
 }
 
 .postcard-stamp {
