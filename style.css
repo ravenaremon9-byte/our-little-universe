@@ -100,11 +100,16 @@ h1 {
   position: absolute;
   top: 12px;
   right: 14px;
-  width: 38px;
-  height: 38px;
-  border: 1px solid #a87979;
+  width: 42px;
+  height: 42px;
+  border: 1px dashed #a87979;
+  border-radius: 50%;
   color: #a87979;
-  line-height: 36px;
+  background: #f8eee5;
+  line-height: 40px;
+  font-size: 20px;
+  transform: rotate(12deg);
+  z-index: 2;
 }
 
 .postcard-label,
@@ -122,9 +127,15 @@ h1 {
 }
 
 .postcard-caption {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid #d8c8b5;
   color: #8a5362;
+  font-family: Georgia, serif;
   font-style: italic;
-  font-size: 15px;
+  font-size: 16px;
+  letter-spacing: .5px;
+  text-align: center;
 }
 
 .password-section {
