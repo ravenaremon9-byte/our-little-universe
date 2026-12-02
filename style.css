@@ -199,7 +199,20 @@ button:hover {
 #hintButton {
   background: transparent;
   color: #753e4c;
-  border: 1px solid #a9977f;
+  border: 1px solid #b7a58b;
+  box-shadow: none;
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 10px 20px;
+  transition: all .3s ease;
+}
+
+#hintButton:hover {
+  background: #f1e6d9;
+  color: #8b5360;
+  border-color: #8b5360;
+  box-shadow: 0 3px 9px #753e4c20;
+  transform: translateY(-1px);
 }
 
 #message,
