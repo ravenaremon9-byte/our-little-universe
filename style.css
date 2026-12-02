@@ -218,7 +218,14 @@ button:hover {
 #message,
 #hintText {
   color: #8a5362;
+  font-family: Georgia, serif;
   font-style: italic;
+  font-size: 15px;
+  letter-spacing: .4px;
+  line-height: 1.7;
+  margin: 12px auto;
+  text-align: center;
+  transition: opacity .3s ease;
 }
 
 #envelope {
