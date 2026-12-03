@@ -32,11 +32,13 @@
       <h2>Our Little Secret</h2>
       <p>When did our story begin?</p>
       <input type="password" id="password" autocomplete="off">
-      <button id="enterButton">UNLOCK OUR STORY</button>
-      <p id="message"></p>
-      <button id="hintButton">Need a hint?</button>
-      <p id="hintText"></p>
-    </section>
+     <button id="enterButton" onclick="checkPassword()">UNLOCK OUR STORY</button>
+
+<p id="message"></p>
+
+<button id="hintButton" onclick="showHint()">Need a hint?</button>
+
+<p id="hintText"></p>
 
     <section id="envelope" hidden>
       <div class="envelope-icon">✉</div>
