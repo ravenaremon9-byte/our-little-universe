@@ -22,15 +22,15 @@ body {
   text-align: center;
 
   background:
-    radial-gradient(ellipse at 10% 15%, #ffffff80, transparent 35%),
-    radial-gradient(ellipse at 90% 85%, #c9b99d55, transparent 40%),
-    linear-gradient(135deg, #f5eddf, #e9dfce, #f4eadb);
+  radial-gradient(ellipse at 15% 10%, #53658b55, transparent 40%),
+  radial-gradient(ellipse at 85% 90%, #65518a55, transparent 45%),
+  linear-gradient(135deg, #172442, #101B35, #211d3d);
 
-  border: 1px solid #b7a58b;
-  outline: 1px solid #c9b99d;
-  outline-offset: -10px;
-  box-shadow: 0 12px 45px #44352b30;
-}
+border: 1px solid #53658b;
+outline: 1px solid #7895aa55;
+outline-offset: -10px;
+box-shadow: 0 12px 45px #050b1b80;
+  
 .scrapbook::before,
 .scrapbook::after {
   content: "✿  ❀";
