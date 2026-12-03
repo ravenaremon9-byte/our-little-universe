@@ -42,3 +42,9 @@ function showHint() {
     hintText.textContent = "That's all the hints for now ♡";
   }
 }
+document.getElementById("openEnvelope").addEventListener("click", function () {
+  document.getElementById("letterEnvelope").classList.add("open");
+
+  this.disabled = true;
+  this.textContent = "OPENING... ♡";
+});
