@@ -1,4 +1,4 @@
-const correctPassword = "07/10/2026";
+const correctPassword = "7102026";
 
 let hintCount = 0;
 
