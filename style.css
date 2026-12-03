@@ -300,3 +300,96 @@ button:hover {
     width: 95%;
   }
 }
+/* The blue letter envelope */
+
+.letter-envelope {
+  position: relative;
+  width: min(90%, 360px);
+  height: 238px;
+  margin: 45px auto 20px;
+  background: #263D65;
+  border: 1px solid #7895AA;
+  border-radius: 4px;
+  box-shadow: 0 15px 35px #050b1b80;
+  perspective: 900px;
+}
+
+.envelope-back {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, #405B85, #1D3154);
+  z-index: 1;
+}
+
+.letter-paper {
+  position: absolute;
+  left: 9%;
+  bottom: 18px;
+  width: 82%;
+  height: 185px;
+  padding: 20px;
+  box-sizing: border-box;
+  background: #F8F0E7;
+  color: #263957;
+  z-index: 2;
+  box-shadow: 0 2px 12px #050b1b30;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.letter-paper span {
+  color: #854653;
+  font-size: 25px;
+}
+
+.letter-paper p {
+  color: #51436F;
+  font-size: 19px;
+}
+
+.envelope-front {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, #536F9B, #263D65);
+  clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+  z-index: 3;
+}
+
+.envelope-flap {
+  position: absolute;
+  inset: 0;
+  background: #405B85;
+  clip-path: polygon(0 0, 100% 0, 50% 62%);
+  transform-origin: top center;
+  z-index: 4;
+  backface-visibility: visible;
+}
+
+.wax-seal {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #854653;
+  color: #F8F0E7;
+  border: 2px solid #A66B76;
+  box-shadow: 0 3px 9px #050b1b55;
+  font-size: 25px;
+  z-index: 5;
+}
+
+.envelope-caption {
+  color: #D7C9E8;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  font-style: italic;
+  text-align: center;
+}
+
+#openEnvelope {
+  margin-top: 15px;
+}
