@@ -16,6 +16,12 @@ function checkPassword() {
   if (password === correctPassword) {
     message.textContent = "You found your way in... ♡";
     hintText.textContent = "";
+    document.getElementById("envelope").hidden = false;
+
+document.getElementById("envelope").scrollIntoView({
+  behavior: "smooth",
+  block: "center"
+});
 
     document.getElementById("password").disabled = true;
     document.getElementById("enterButton").disabled = true;
