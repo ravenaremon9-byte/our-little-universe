@@ -302,3 +302,10 @@ button:hover {
   margin: 18px auto;
   transform: rotate(-1deg);
 }
+h1,
+h2,
+h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  color: #F8F0E7;
+}
