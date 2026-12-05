@@ -302,39 +302,44 @@ button:hover {
 }
 /* The blue letter envelope */
 
+/* REALISTIC BLUE ENVELOPE */
+
 .letter-envelope {
   position: relative;
   width: min(90%, 360px);
   height: 238px;
-  margin: 45px auto 20px;
-  background: #263D65;
-  border: 1px solid #7895AA;
-  border-radius: 4px;
-  box-shadow: 0 15px 35px #050b1b80;
-  perspective: 900px;
+  margin: 65px auto 30px;
+  perspective: 1000px;
+  isolation: isolate;
 }
+
+/* Envelope body */
 
 .envelope-back {
   position: absolute;
   inset: 0;
   background: linear-gradient(145deg, #405B85, #1D3154);
+  border: 1px solid #7895AA;
+  border-radius: 5px;
   z-index: 1;
 }
 
+/* Letter inside */
+
 .letter-paper {
   position: absolute;
-  left: 9%;
- bottom: -35px;
   width: 82%;
-height: 185px;
+  height: 185px;
+  left: 9%;
+  bottom: 8px;
   padding: 20px;
-  box-sizing: border-box;
   background: #F8F0E7;
   color: #263957;
-  z-index: 2;
   box-shadow: 0 2px 12px #050b1b30;
   font-family: 'Cormorant Garamond', serif;
+  z-index: 2;
   transform: translateY(0);
+  transition: transform 1.2s ease .5s;
 }
 
 .letter-paper span {
@@ -347,13 +352,23 @@ height: 185px;
   font-size: 19px;
 }
 
+/* Front pocket */
+
 .envelope-front {
   position: absolute;
   inset: 0;
   background: linear-gradient(145deg, #536F9B, #263D65);
-  clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+  clip-path: polygon(
+    0 42%,
+    50% 76%,
+    100% 42%,
+    100% 100%,
+    0 100%
+  );
   z-index: 3;
 }
+
+/* Opening flap */
 
 .envelope-flap {
   position: absolute;
@@ -361,9 +376,12 @@ height: 185px;
   background: #405B85;
   clip-path: polygon(0 0, 100% 0, 50% 62%);
   transform-origin: top center;
+  backface-visibility: hidden;
+  transition: transform .7s ease;
   z-index: 4;
-  backface-visibility: visible;
 }
+
+/* Wax seal */
 
 .wax-seal {
   position: absolute;
@@ -381,40 +399,21 @@ height: 185px;
   box-shadow: 0 3px 9px #050b1b55;
   font-size: 25px;
   z-index: 5;
+  transition: opacity .3s ease;
 }
 
-.envelope-caption {
-  color: #D7C9E8;
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 21px;
-  font-style: italic;
-  text-align: center;
-}
-
-#openEnvelope {
-  margin-top: 15px;
-}
-/* Envelope opening animation */
-
-.letter-envelope .envelope-flap {
-  transition: transform .8s ease;
-}
-
-.letter-envelope .letter-paper {
-  transition: transform 1s ease, z-index 0s;
-}
+/* Opening animation */
 
 .letter-envelope.open .envelope-flap {
   transform: rotateX(180deg);
-  z-index: 1;
-}
-
-.letter-envelope.open .letter-paper {
-  transform: translateY(-180px);
-  z-index: 2;
+  z-index: 0;
 }
 
 .letter-envelope.open .wax-seal {
   opacity: 0;
-  transition: opacity .3s ease;
+}
+
+.letter-envelope.open .letter-paper {
+  transform: translateY(-155px);
+  z-index: 6;
 }
