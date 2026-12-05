@@ -411,7 +411,7 @@ button:hover {
 
 .letter-envelope.open .letter-paper {
   transform: translateY(-150px);
-  z-index: 6;
+  z-index: 2;
 }
 
 .letter-envelope.open .wax-seal {
