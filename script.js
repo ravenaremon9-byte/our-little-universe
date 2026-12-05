@@ -55,7 +55,7 @@ document.getElementById("openEnvelope").addEventListener("click", function () {
   }, 1500);
 });
 
-// MOVE TO THE FULL SCREEN GAME PAGE
+// SMOOTH TRANSITION TO THE GAME
 document.getElementById("nextToGame").addEventListener("click", function () {
   const scrapbook = document.querySelector(".scrapbook");
   const gameIntro = document.getElementById("gameIntro");
@@ -64,9 +64,14 @@ document.getElementById("nextToGame").addEventListener("click", function () {
 
   setTimeout(function () {
     scrapbook.hidden = true;
+
     gameIntro.hidden = false;
+    gameIntro.classList.remove("page-fade-in");
+
+    void gameIntro.offsetWidth;
+
     gameIntro.classList.add("page-fade-in");
 
     window.scrollTo(0, 0);
-  }, 900);
+  }, 1200);
 });
