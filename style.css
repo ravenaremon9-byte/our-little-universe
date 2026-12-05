@@ -299,8 +299,6 @@ button:hover {
   .memory-postcard {
     width: 95%;
   }
-}
-/* The blue letter envelope */
 
 /* REALISTIC BLUE ENVELOPE */
 
@@ -313,8 +311,7 @@ button:hover {
   isolation: isolate;
 }
 
-/* Envelope body */
-
+/* Envelope back */
 .envelope-back {
   position: absolute;
   inset: 0;
@@ -324,8 +321,7 @@ button:hover {
   z-index: 1;
 }
 
-/* Letter inside */
-
+/* Letter paper */
 .letter-paper {
   position: absolute;
   width: 82%;
@@ -333,79 +329,62 @@ button:hover {
   left: 9%;
   bottom: 8px;
   padding: 20px;
+  box-sizing: border-box;
   background: #F8F0E7;
   color: #263957;
   box-shadow: 0 2px 12px #050b1b30;
   font-family: 'Cormorant Garamond', serif;
   z-index: 2;
+  opacity: 0;
+  visibility: hidden;
   transform: translateY(0);
-  transition: transform 1.2s ease .5s;
-opacity: 0;
-transition: transform 1.2s ease .5s, opacity .5s ease;
-}
-
-.letter-paper span {
-  color: #854653;
-  font-size: 25px;
-}
-
-.letter-paper p {
-  color: #51436F;
-  font-size: 19px;
+  transition:
+    transform 1s ease .5s,
+    opacity .5s ease .5s,
+    visibility 0s linear 1.5s;
 }
 
 /* Front pocket */
-
 .envelope-front {
   position: absolute;
   inset: 0;
-  background: linear-gradient(145deg, #536F9B, #263D65);
-  clip-path: polygon(
-    0 42%,
-    50% 76%,
-    100% 42%,
-    100% 100%,
-    0 100%
-  );
+  background: linear-gradient(145deg, #405B85, #263D65);
+  clip-path: polygon(0 42%, 50% 76%, 100% 42%, 100% 100%, 0 100%);
   z-index: 3;
 }
 
-/* Opening flap */
-
+/* Envelope flap */
 .envelope-flap {
   position: absolute;
   inset: 0;
-  background: #405B85;
-  clip-path: polygon(0 0, 100% 0, 50% 62%);
-  transform-origin: top center;
-  backface-visibility: hidden;
-  transition: transform .7s ease;
+  background: linear-gradient(145deg, #58749D, #304A70);
+  clip-path: polygon(0 0, 100% 0, 50% 58%);
+  transform-origin: top;
+  transition: transform .8s ease;
   z-index: 4;
 }
 
 /* Wax seal */
-
 .wax-seal {
   position: absolute;
+  top: 43%;
   left: 50%;
-  top: 52%;
   transform: translate(-50%, -50%);
-  width: 48px;
-  height: 48px;
-  display: grid;
-  place-items: center;
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 50%;
-  background: #854653;
-  color: #F8F0E7;
-  border: 2px solid #A66B76;
-  box-shadow: 0 3px 9px #050b1b55;
-  font-size: 25px;
+  background: #873F58;
+  color: #F8E8E8;
+  font-size: 24px;
+  box-shadow: 0 3px 8px #101B3540;
   z-index: 5;
   transition: opacity .3s ease;
 }
 
 /* Opening animation */
-
 .letter-envelope.open .envelope-flap {
   transform: rotateX(180deg);
   z-index: 0;
@@ -417,6 +396,24 @@ transition: transform 1.2s ease .5s, opacity .5s ease;
 
 .letter-envelope.open .letter-paper {
   transform: translateY(-155px);
-  z-index: 2;
   opacity: 1;
+  visibility: visible;
+  transition:
+    transform 1s ease .5s,
+    opacity .5s ease .5s,
+    visibility 0s;
+}
+
+/* Caption and button */
+
+.envelope-caption {
+  color: #D7C9E8;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  font-style: italic;
+  text-align: center;
+}
+
+#openEnvelope {
+  margin-top: 15px;
 }
