@@ -334,6 +334,7 @@ button:hover {
   z-index: 2;
   box-shadow: 0 2px 12px #050b1b30;
   font-family: 'Cormorant Garamond', serif;
+  transform: translateY(0);
 }
 
 .letter-paper span {
