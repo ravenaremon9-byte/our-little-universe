@@ -435,3 +435,57 @@ button:hover {
   font-weight: 700 !important;
   text-shadow: none !important;
 }
+
+/* GAME INTRO SCREEN */
+
+#gameIntro {
+  width: 100%;
+  min-height: 650px;
+  margin-top: 50px;
+}
+
+.game-screen {
+  min-height: 600px;
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(
+    180deg,
+    #080D27,
+    #17264B,
+    #293D68
+  );
+  border: 1px solid #7895AA;
+  border-radius: 12px;
+  box-shadow: 0 0 30px #526B9A40;
+}
+
+.game-title {
+  color: #D7C9E8;
+  letter-spacing: 4px;
+  font-size: 13px;
+}
+
+.game-screen h1 {
+  color: #F8F0E7;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 55px;
+  margin: 25px 0;
+}
+
+.game-screen p {
+  color: #E2D8ED;
+}
+
+#startGame {
+  margin-top: 35px;
+  padding: 15px 35px;
+  background: #405B85;
+  color: #FFFFFF;
+  border: 1px solid #A9BCD5;
+  cursor: pointer;
+  letter-spacing: 2px;
+}
