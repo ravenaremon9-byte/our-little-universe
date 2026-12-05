@@ -324,9 +324,9 @@ button:hover {
 .letter-paper {
   position: absolute;
   left: 9%;
-  bottom: 18px;
+ bottom: -35px;
   width: 82%;
-  height: 185px;
+height: 185px;
   padding: 20px;
   box-sizing: border-box;
   background: #F8F0E7;
@@ -410,7 +410,7 @@ button:hover {
 }
 
 .letter-envelope.open .letter-paper {
-  transform: translateY(-150px);
+  transform: translateY(-180px);
   z-index: 2;
 }
 
