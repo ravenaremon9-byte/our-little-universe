@@ -422,3 +422,9 @@ button:hover {
 #openEnvelope {
   margin-top: 15px;
 }
+.letter-paper,
+.letter-paper p,
+.letter-paper span {
+  color: #071A35 !important;
+  opacity: 1 !important;
+}
