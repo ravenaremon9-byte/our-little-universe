@@ -46,5 +46,27 @@ document.getElementById("openEnvelope").addEventListener("click", function () {
   document.getElementById("letterEnvelope").classList.add("open");
 
   this.disabled = true;
-  this.textContent = "OPENING... ♡";
+  this.textContent = "OPENED ♡";
+
+  setTimeout(function () {
+    document.getElementById("nextToGame").hidden = false;
+  }, 1500);
+});
+
+document.getElementById("nextToGame").addEventListener("click", function () {
+  const envelope = document.getElementById("envelope");
+  const gameIntro = document.getElementById("gameIntro");
+
+  envelope.classList.add("fade-out");
+
+  setTimeout(function () {
+    envelope.hidden = true;
+    gameIntro.hidden = false;
+    gameIntro.classList.add("fade-in");
+
+    gameIntro.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+  }, 700);
 });
