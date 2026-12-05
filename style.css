@@ -410,7 +410,7 @@ button:hover {
 }
 
 .letter-envelope.open .letter-paper {
-  transform: translateY(-135px);
+  transform: translateY(-150px);
   z-index: 6;
 }
 
