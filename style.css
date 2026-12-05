@@ -340,6 +340,8 @@ button:hover {
   z-index: 2;
   transform: translateY(0);
   transition: transform 1.2s ease .5s;
+opacity: 0;
+transition: transform 1.2s ease .5s, opacity .5s ease;
 }
 
 .letter-paper span {
@@ -415,5 +417,6 @@ button:hover {
 
 .letter-envelope.open .letter-paper {
   transform: translateY(-155px);
-  z-index: 6;
+  z-index: 2;
+  opacity: 1;
 }
