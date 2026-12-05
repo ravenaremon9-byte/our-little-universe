@@ -303,12 +303,17 @@ button:hover {
 /* REALISTIC BLUE ENVELOPE */
 
 .letter-envelope {
+  display: block;
   position: relative;
   width: min(90%, 360px);
   height: 238px;
   margin: 65px auto 30px;
   perspective: 1000px;
   isolation: isolate;
+  background: linear-gradient(145deg, #405B85, #1D3154);
+  border: 1px solid #7895AA;
+  border-radius: 5px;
+  box-shadow: 0 8px 25px #050b1b50;
 }
 
 /* Envelope back */
