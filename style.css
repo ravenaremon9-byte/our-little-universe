@@ -428,3 +428,10 @@ button:hover {
   color: #071A35 !important;
   opacity: 1 !important;
 }
+.letter-envelope .letter-paper p {
+  color: #07152E !important;
+  -webkit-text-fill-color: #07152E !important;
+  opacity: 1 !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+}
