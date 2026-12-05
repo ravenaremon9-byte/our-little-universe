@@ -547,3 +547,25 @@ button:hover {
   align-items: center;
   justify-content: center;
 }
+/* FULL PAGE TRANSITION */
+.scrapbook {
+  transition: opacity 0.9s ease;
+}
+
+.scrapbook.page-fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#gameIntro.page-fade-in {
+  animation: fullPageFadeIn 1.2s ease forwards;
+}
+
+@keyframes fullPageFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
