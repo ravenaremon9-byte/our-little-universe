@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <main class="scrapbook">
     <div class="top-decoration">✿ ❀ ✿</div>
 
@@ -16,11 +17,10 @@
     <p class="intro">There's a little secret waiting for you.</p>
 
     <section class="memory-postcard">
-      <img
-  src="mar-girgis.jpg"
-  alt="Mar Girgis Metro Station"
-  class="station-photo"
->
+      <img src="mar-girgis.jpg"
+           alt="Mar Girgis Metro Station"
+           class="station-photo">
+
       <div class="postcard-stamp">♡</div>
       <p class="postcard-label">A LITTLE PLACE, A BIG MEMORY</p>
       <h2>MAR GIRGIS</h2>
@@ -31,51 +31,35 @@
     <section class="password-section">
       <h2>Our Little Secret</h2>
       <p>When did our story begin?</p>
+
       <input type="password" id="password" autocomplete="off">
-     <button id="enterButton" onclick="checkPassword()">UNLOCK OUR STORY</button>
 
-<p id="message"></p>
+      <button id="enterButton" onclick="checkPassword()">UNLOCK OUR STORY</button>
+      <p id="message"></p>
 
-<button id="hintButton" onclick="showHint()">Need a hint?</button>
+      <button id="hintButton" onclick="showHint()">Need a hint?</button>
+      <p id="hintText"></p>
 
-<p id="hintText"></p>
+      <section id="envelope" hidden>
+        <div class="letter-envelope" id="letterEnvelope">
+          <div class="letter-paper">
+            <span>♡</span>
+            <p>A little something for you...</p>
+          </div>
 
-  <section id="envelope" hidden>
-  <div class="letter-envelope" id="letterEnvelope">
-    <div class="letter-paper">
-      <span>♡</span>
-      <p>A little something for you...</p>
-    </div>
+          <div class="envelope-back"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal">♡</div>
+        </div>
 
-    <div class="envelope-back"></div>
-    <div class="envelope-front"></div>
-    <div class="envelope-flap"></div>
+        <p class="envelope-caption">A little piece of us ♡</p>
 
-    <div class="wax-seal">♡</div>
-  </div>
+        <button id="openEnvelope">OPEN YOUR LETTER</button>
+        <button id="nextToGame" hidden>NEXT →</button>
+      </section>
+    </section>
 
-  <p class="envelope-caption">A little piece of us ♡</p>
-
-  <button id="openEnvelope">OPEN YOUR LETTER</button>
-    <button id="nextToGame" hidden>NEXT →</button>
-</section>
-
-<section id="gameIntro" hidden>
-
-  <div class="game-screen">
-
-    <p class="game-title">OUR LITTLE UNIVERSE</p>
-
-    <h1>Hiii, Jojo!</h1>
-
-    <p>READY FOR YOUR NEXT ADVENTURE?</p>
-
-    <button id="startGame">PRESS START</button>
-
-  </div>
-
-</section>   
-      
     <div class="bottom-decoration">♡ ✿ ♡</div>
   </main>
 
