@@ -60,18 +60,33 @@ document.getElementById("nextToGame").addEventListener("click", function () {
   const scrapbook = document.querySelector(".scrapbook");
   const gameIntro = document.getElementById("gameIntro");
 
-  scrapbook.classList.add("page-fade-out");
+  scrapbook.animate(
+    [
+      { opacity: 1 },
+      { opacity: 0 }
+    ],
+    {
+      duration: 1200,
+      easing: "ease-in-out",
+      fill: "forwards"
+    }
+  ).onfinish = function () {
 
-  setTimeout(function () {
     scrapbook.hidden = true;
-
     gameIntro.hidden = false;
-    gameIntro.classList.remove("page-fade-in");
 
-    void gameIntro.offsetWidth;
-
-    gameIntro.classList.add("page-fade-in");
+    gameIntro.animate(
+      [
+        { opacity: 0 },
+        { opacity: 1 }
+      ],
+      {
+        duration: 1500,
+        easing: "ease-in-out",
+        fill: "forwards"
+      }
+    );
 
     window.scrollTo(0, 0);
-  }, 1200);
+  };
 });
