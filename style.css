@@ -760,3 +760,80 @@ button:hover {
   background: #9ba5b5;
   box-shadow: 0 4px 0 #343f52;
 }
+/* PIXEL ART MOVING TRAIN */
+
+.passing-train {
+  position: absolute;
+  bottom: 39%;
+  left: 0;
+  height: 105px;
+  display: flex;
+  align-items: center;
+  z-index: 2;
+  transform: translateX(100vw);
+  animation: trainPassing 12s linear infinite;
+  image-rendering: pixelated;
+}
+
+.train-front {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  background: #405b7c;
+  border: 5px solid #182943;
+  border-radius: 12px 0 0 5px;
+  box-shadow: inset 0 -12px #293e5b;
+}
+
+.train-driver-window {
+  position: absolute;
+  top: 12px;
+  left: 17px;
+  width: 48px;
+  height: 32px;
+  background: #f4dca0;
+  border: 5px solid #172b49;
+  box-shadow: inset 0 0 12px #fff0b0;
+}
+
+.train-light {
+  position: absolute;
+  right: -10px;
+  bottom: 8px;
+  width: 13px;
+  height: 13px;
+  background: #fff1b5;
+  box-shadow: 0 0 15px #ffe9a0;
+}
+
+.train-carriage {
+  position: relative;
+  width: 230px;
+  height: 90px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-evenly;
+  padding-top: 13px;
+  background: #354f70;
+  border: 5px solid #172b49;
+  border-left: 3px solid #172b49;
+  box-shadow: inset 0 -12px #263c59;
+}
+
+.train-window {
+  width: 38px;
+  height: 34px;
+  background: #f3dca2;
+  border: 5px solid #172b49;
+  box-shadow: inset 0 0 10px #fff2c4;
+}
+
+@keyframes trainPassing {
+  from {
+    transform: translateX(100vw);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
