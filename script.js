@@ -90,3 +90,10 @@ document.getElementById("nextToGame").addEventListener("click", function () {
     window.scrollTo(0, 0);
   };
 });
+// START THE GAME
+document.getElementById("startGame").addEventListener("click", function () {
+  document.getElementById("gameIntro").hidden = true;
+  document.getElementById("gameScene").hidden = false;
+
+  window.scrollTo(0, 0);
+});
