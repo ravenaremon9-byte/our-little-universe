@@ -837,3 +837,86 @@ button:hover {
     transform: translateX(-100%);
   }
 }
+/* BEAUTIFUL PIXEL NIGHT SKY */
+
+.station-sky {
+  background:
+    radial-gradient(ellipse at 80% 65%, #52618a55, transparent 35%),
+    linear-gradient(
+      180deg,
+      #080d25 0%,
+      #18264b 45%,
+      #39466f 100%
+    );
+}
+
+/* GLOWING GOLDEN MOON */
+
+.moon {
+  position: absolute;
+  top: 12%;
+  right: 15%;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #ffe7a0;
+  box-shadow:
+    0 0 15px 6px #ffe7a055,
+    0 0 35px 18px #ffe7a033,
+    0 0 75px 35px #ffe7a018;
+}
+
+.moon::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 18px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #18264b;
+}
+
+/* TWINKLING STARS */
+
+.station-sky::before {
+  content: "✦  ·     ✧       ·   ✦       ·";
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  width: 75%;
+  color: #fff0c4;
+  font-size: 19px;
+  letter-spacing: 15px;
+  line-height: 65px;
+  text-shadow: 0 0 10px #fff0c4;
+  animation: starsTwinkle 3s ease-in-out infinite alternate;
+}
+
+@keyframes starsTwinkle {
+  from {
+    opacity: 0.45;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* STATION SIGN */
+
+.station-name {
+  position: absolute;
+  top: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  padding: 10px 25px;
+  background: #263c60;
+  border: 4px solid #b7c4d5;
+  color: #fff0ce;
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  white-space: nowrap;
+  box-shadow: 0 0 15px #ffe7a033;
+}
