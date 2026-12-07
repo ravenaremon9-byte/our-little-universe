@@ -1208,3 +1208,18 @@ document.getElementById("startLevel").addEventListener("click", function () {
   opacity: 1;
   visibility: visible;
 }
+/* KEEP HEADER HIDDEN UNTIL START */
+
+#gameScene .game-header,
+#gameScene .mission-progress {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none;
+}
+
+#gameScene .game-header.show-ui,
+#gameScene .mission-progress.show-ui {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto;
+}
