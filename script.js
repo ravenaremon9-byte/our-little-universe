@@ -253,7 +253,7 @@ answerOptions.addEventListener("click", function (event) {
       nextButton.className = "answer-option";
       nextButton.textContent = "NEXT LEVEL →";
 
-      answerMessage.insertAdjacentElement("afterend", nextButton);
+      answerMessage.appendChild(nextButton);
 
       nextButton.addEventListener("click", function () {
 
