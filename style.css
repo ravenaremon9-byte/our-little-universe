@@ -920,3 +920,30 @@ button:hover {
   white-space: nowrap;
   box-shadow: 0 0 15px #ffe7a033;
 }
+/* NEW ANIMATED GAME BACKGROUND */
+
+#gameScene {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 10000;
+  overflow: hidden;
+  background: #080e22;
+}
+
+#gameScene[hidden] {
+  display: none !important;
+}
+
+.game-background {
+  width: 100%;
+  height: 100%;
+}
+
+.game-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
