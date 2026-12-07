@@ -72,107 +72,51 @@
     </div>
   </section>
 <!-- GAME SCENE -->
- <section id="gameScene" hidden>
-  <div class="station-game">
+<section id="gameScene" hidden>
+  <div class="pixel-game-world">
 
-    <!-- NIGHT SKY -->
-    <div class="station-sky">
-      <div class="stars">
-        <span class="star star-1"></span>
-        <span class="star star-2"></span>
-        <span class="star star-3"></span>
-        <span class="star star-4"></span>
-        <span class="star star-5"></span>
-        <span class="star star-6"></span>
-        <span class="star star-7"></span>
-        <span class="star star-8"></span>
-        <span class="star star-9"></span>
-        <span class="star star-10"></span>
-        <span class="star star-11"></span>
-        <span class="star star-12"></span>
-      </div>
+    <svg class="pixel-scene" viewBox="0 0 960 540"
+         xmlns="http://www.w3.org/2000/svg"
+         shape-rendering="crispEdges">
 
-      <div class="moon">
-        <span class="moon-crater crater-1"></span>
-        <span class="moon-crater crater-2"></span>
-        <span class="moon-crater crater-3"></span>
-      </div>
+      <!-- NIGHT SKY -->
+      <rect width="960" height="540" fill="#101b3b"/>
 
-      <div class="night-clouds"></div>
-    </div>
+      <rect width="960" height="260" fill="#17264b" opacity=".45"/>
 
-    <!-- CITY AND CHURCH -->
-    <div class="station-background">
+      <!-- STARS -->
+      <g fill="#fff1c9">
+        <rect x="80" y="55" width="4" height="4"/>
+        <rect x="180" y="105" width="3" height="3"/>
+        <rect x="290" y="42" width="4" height="4"/>
+        <rect x="390" y="90" width="3" height="3"/>
+        <rect x="510" y="48" width="4" height="4"/>
+        <rect x="620" y="115" width="3" height="3"/>
+        <rect x="740" y="40" width="4" height="4"/>
+        <rect x="850" y="105" width="3" height="3"/>
+        <rect x="120" y="180" width="3" height="3"/>
+        <rect x="340" y="160" width="4" height="4"/>
+        <rect x="570" y="190" width="3" height="3"/>
+        <rect x="790" y="170" width="4" height="4"/>
+      </g>
 
-      <div class="city-buildings">
-        <div class="city-building building-1"></div>
-        <div class="city-building building-2"></div>
-        <div class="city-building building-3"></div>
-        <div class="city-trees"></div>
-      </div>
+      <!-- GLOWING MOON -->
+      <circle cx="790" cy="105" r="66"
+              fill="#f5d98b" opacity=".10"/>
+      <circle cx="790" cy="105" r="49"
+              fill="#f7df9b"/>
+      <circle cx="775" cy="87" r="7"
+              fill="#eacb7e"/>
+      <circle cx="810" cy="120" r="5"
+              fill="#eacb7e"/>
+      <circle cx="800" cy="75" r="3"
+              fill="#eacb7e"/>
 
-      <div class="mar-girgis-church">
-        <div class="church-tower"></div>
-        <div class="church-main">
-          <div class="church-dome"></div>
-          <div class="church-cross"></div>
-          <div class="church-window"></div>
-          <div class="church-window"></div>
-          <div class="church-window"></div>
-          <div class="church-door"></div>
-        </div>
-      </div>
+      <!-- DISTANT HORIZON -->
+      <rect x="0" y="260" width="960" height="280"
+            fill="#18213b"/>
 
-    </div>
-
-    <!-- STATION ROOF AND SIGN -->
-    <div class="station-roof"></div>
-
-    <div class="station-pillar">
-      <div class="station-sign">
-        <span>مارجرجس</span>
-        <span>Mar Girgis</span>
-      </div>
-    </div>
-
-    <!-- MOVING METRO TRAIN -->
-    <div class="passing-train">
-
-      <div class="train-front">
-        <div class="train-driver-window"></div>
-        <div class="train-light"></div>
-      </div>
-
-      <div class="train-carriage">
-        <div class="train-window"></div>
-        <div class="train-window"></div>
-        <div class="train-window"></div>
-        <div class="train-window"></div>
-      </div>
-
-      <div class="train-carriage">
-        <div class="train-window"></div>
-        <div class="train-window"></div>
-        <div class="train-window"></div>
-        <div class="train-window"></div>
-      </div>
-
-    </div>
-
-    <!-- PLATFORM AND SEATS -->
-    <div class="station-platform">
-      <div class="platform-lights"></div>
-
-      <div class="red-bench"></div>
-      <div class="game-characters"></div>
-    </div>
-
-    <!-- RAILS AND REFLECTIONS -->
-    <div class="station-rails">
-      <div class="rail"></div>
-      <div class="rail"></div>
-      <div class="rail-reflection"></div>
-    </div>
+    </svg>
 
   </div>
 </section>
