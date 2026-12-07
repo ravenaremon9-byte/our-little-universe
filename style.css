@@ -1212,12 +1212,21 @@ document.getElementById("startLevel").addEventListener("click", function () {
   visibility: visible !important;
   pointer-events: auto;
 }
-.letter-paper h2 {
-  font-size: 22px;
-  line-height: 1.4;
+#letterEnvelope .letter-paper h2,
+#letterEnvelope .letter-paper p,
+#letterEnvelope .letter-paper span {
+  font-family: inherit !important;
+  color: #000000 !important;
+  text-align: center;
 }
 
-.letter-paper p {
-  font-size: 14px;
+#letterEnvelope .letter-paper h2 {
+  font-size: 20px !important;
+  line-height: 1.4;
+  margin: 15px 0;
+}
+
+#letterEnvelope .letter-paper p {
+  font-size: 14px !important;
   line-height: 1.6;
 }
