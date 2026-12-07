@@ -936,17 +936,6 @@ button:hover {
   display: none !important;
 }
 
-.game-background {
-  width: 100%;
-  height: 100%;
-}
-
-.game-background img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
-}
 /* PIXEL GAME FONT */
 
 .pixel-font {
