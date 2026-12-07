@@ -1212,3 +1212,12 @@ document.getElementById("startLevel").addEventListener("click", function () {
   visibility: visible !important;
   pointer-events: auto;
 }
+.letter-paper h2 {
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.letter-paper p {
+  font-size: 14px;
+  line-height: 1.6;
+}
