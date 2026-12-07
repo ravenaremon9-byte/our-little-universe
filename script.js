@@ -141,3 +141,30 @@ document.getElementById("startLevel").addEventListener("click", function () {
     missionProgress.classList.add("show-ui");
   }, 500);
 });
+// FIRST QUESTION ANSWERS
+
+const answerButtons = document.querySelectorAll(".answer-option");
+const answerMessage = document.getElementById("answerMessage");
+
+answerButtons.forEach(function (button) {
+  button.addEventListener("click", function () {
+
+    const selectedAnswer = this.textContent.trim();
+
+    if (selectedAnswer === "B. 25 MINUTES") {
+      answerMessage.textContent = "CORRECT! YOU REMEMBER ♡";
+      answerMessage.hidden = false;
+      answerMessage.style.color = "#b8ffd0";
+
+      answerButtons.forEach(function (option) {
+        option.disabled = true;
+      });
+
+    } else {
+      answerMessage.textContent = "THINK HARDER, JOJO!";
+      answerMessage.hidden = false;
+      answerMessage.style.color = "#ffd0d0";
+    }
+
+  });
+});
