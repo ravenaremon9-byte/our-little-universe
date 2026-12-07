@@ -1194,3 +1194,17 @@ document.getElementById("startLevel").addEventListener("click", function () {
     questionCard.classList.add("show-question");
   }, 500);
 });
+/* HIDE GAME HEADER BEFORE START */
+
+.game-header,
+.mission-progress {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+.game-header.show-ui,
+.mission-progress.show-ui {
+  opacity: 1;
+  visibility: visible;
+}
