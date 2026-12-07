@@ -129,11 +129,15 @@ document.getElementById("startGame").addEventListener("click", function () {
 document.getElementById("startLevel").addEventListener("click", function () {
   const startButton = document.getElementById("startLevel");
   const questionCard = document.querySelector(".question-card");
+  const gameHeader = document.querySelector(".game-header");
+  const missionProgress = document.querySelector(".mission-progress");
 
   startButton.classList.add("hide-start");
 
   setTimeout(function () {
     startButton.hidden = true;
     questionCard.classList.add("show-question");
+    gameHeader.classList.add("show-ui");
+    missionProgress.classList.add("show-ui");
   }, 500);
 });
