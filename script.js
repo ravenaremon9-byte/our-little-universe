@@ -124,3 +124,16 @@ document.getElementById("startGame").addEventListener("click", function () {
     window.scrollTo(0, 0);
   };
 });
+// START LEVEL WITH FADE TRANSITION
+
+document.getElementById("startLevel").addEventListener("click", function () {
+  const startButton = document.getElementById("startLevel");
+  const questionCard = document.querySelector(".question-card");
+
+  startButton.classList.add("hide-start");
+
+  setTimeout(function () {
+    startButton.hidden = true;
+    questionCard.classList.add("show-question");
+  }, 500);
+});
