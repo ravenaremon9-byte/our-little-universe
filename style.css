@@ -1117,3 +1117,8 @@ button:hover {
     padding: 10px 5px;
   }
 }
+#gameScene .game-ui {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
