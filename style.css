@@ -1122,3 +1122,29 @@ button:hover {
   visibility: visible !important;
   opacity: 1 !important;
 }
+/* START LEVEL BUTTON */
+
+.start-level {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: transparent;
+  border: none;
+  color: #f1f5ff;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 17px;
+  text-shadow:
+    3px 3px 0 #101c38,
+    0 0 12px rgba(169, 202, 255, 0.65);
+  cursor: pointer;
+  z-index: 5;
+  padding: 15px;
+  transition: opacity 0.5s ease;
+}
+
+.start-level:hover {
+  text-shadow:
+    3px 3px 0 #101c38,
+    0 0 18px rgba(169, 202, 255, 0.9);
+}
