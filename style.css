@@ -34,28 +34,6 @@ box-shadow: 0 12px 45px #050b1b80;
 
 /* Galaxy decorations */
 
-.scrapbook::before {
-  content: "✦";
-  position: absolute;
-  top: 35px;
-  left: 35px;
-  color: #A9C2D4;
-  font-size: 65px;
-  opacity: .8;
-  transform: rotate(-20deg);
-}
-
-.scrapbook::after {
-  content: "✧";
-  position: absolute;
-  bottom: 35px;
-  right: 35px;
-  color: #B2A6CC;
-  font-size: 65px;
-  opacity: .8;
-  transform: rotate(15deg);
-}
-
 .top-decoration,
 .bottom-decoration {
   position: relative;
