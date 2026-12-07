@@ -90,10 +90,37 @@ document.getElementById("nextToGame").addEventListener("click", function () {
     window.scrollTo(0, 0);
   };
 });
-// START THE GAME
+// START THE GAME WITH FADE TRANSITION
 document.getElementById("startGame").addEventListener("click", function () {
-  document.getElementById("gameIntro").hidden = true;
-  document.getElementById("gameScene").hidden = false;
+  const gameIntro = document.getElementById("gameIntro");
+  const gameScene = document.getElementById("gameScene");
 
-  window.scrollTo(0, 0);
+  gameIntro.animate(
+    [
+      { opacity: 1 },
+      { opacity: 0 }
+    ],
+    {
+      duration: 1000,
+      easing: "ease-in-out",
+      fill: "forwards"
+    }
+  ).onfinish = function () {
+    gameIntro.hidden = true;
+    gameScene.hidden = false;
+
+    gameScene.animate(
+      [
+        { opacity: 0 },
+        { opacity: 1 }
+      ],
+      {
+        duration: 1500,
+        easing: "ease-in-out",
+        fill: "forwards"
+      }
+    );
+
+    window.scrollTo(0, 0);
+  };
 });
