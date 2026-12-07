@@ -1148,3 +1148,36 @@ button:hover {
     3px 3px 0 #101c38,
     0 0 18px rgba(169, 202, 255, 0.9);
 }
+/* QUESTION FADE IN */
+
+.question-card {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+.question-card.show-question {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* START BUTTON FADE OUT */
+
+.start-level.hide-start {
+  opacity: 0;
+  pointer-events: none;
+}
+
+// START LEVEL WITH FADE TRANSITION
+
+document.getElementById("startLevel").addEventListener("click", function () {
+  const startButton = document.getElementById("startLevel");
+  const questionCard = document.querySelector(".question-card");
+
+  startButton.classList.add("hide-start");
+
+  setTimeout(function () {
+    startButton.hidden = true;
+    questionCard.classList.add("show-question");
+  }, 500);
+});
