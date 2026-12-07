@@ -141,30 +141,145 @@ document.getElementById("startLevel").addEventListener("click", function () {
     missionProgress.classList.add("show-ui");
   }, 500);
 });
-// FIRST QUESTION ANSWERS
+// ALL THREE GAME LEVELS
 
-const answerButtons = document.querySelectorAll(".answer-option");
+const levels = [
+  {
+    category: "FIRST MEMORY",
+    title: "OUR FIRST CALL",
+    question: "How long was our very first call?",
+    answers: [
+      "A. 15 MINUTES",
+      "B. 25 MINUTES",
+      "C. 35 MINUTES",
+      "D. 45 MINUTES"
+    ],
+    correct: "B. 25 MINUTES"
+  },
+  {
+    category: "FIRST HOUR",
+    title: "OUR FIRST HOUR",
+    question: "When was the first time we talked for a whole hour?",
+    answers: [
+      "A. 12/9",
+      "B. 22/9",
+      "C. 02/10",
+      "D. 07/10"
+    ],
+    correct: "B. 22/9"
+  },
+  {
+    category: "FIRST TIME TOGETHER",
+    title: "OUR FIRST TIME TOGETHER",
+    question: "Where was the first place we went together, just the two of us?",
+    answers: [
+      "A. THE MALL",
+      "B. THE UNIVERSITY",
+      "C. A CAFE",
+      "D. THE PARK"
+    ],
+    correct: "B. THE UNIVERSITY"
+  }
+];
+
+let currentLevel = 0;
+
+const questionCard = document.querySelector(".question-card");
+const questionCategory = document.querySelector(".question-category");
+const questionTitle = document.getElementById("questionTitle");
+const questionText = document.getElementById("questionText");
+const answerOptions = document.getElementById("answerOptions");
 const answerMessage = document.getElementById("answerMessage");
+const levelNumber = document.getElementById("levelNumber");
+const progressFill = document.getElementById("progressFill");
 
-answerButtons.forEach(function (button) {
-  button.addEventListener("click", function () {
+function loadLevel() {
+  const level = levels[currentLevel];
 
-    const selectedAnswer = this.textContent.trim();
+  questionCategory.textContent = level.category;
+  questionTitle.textContent = level.title;
+  questionText.textContent = level.question;
 
-    if (selectedAnswer === "B. 25 MINUTES") {
-      answerMessage.textContent = "CORRECT! YOU REMEMBER ♡";
-      answerMessage.hidden = false;
-      answerMessage.style.color = "#b8ffd0";
+  levelNumber.textContent =
+    `LEVEL 0${currentLevel + 1} / 03`;
 
-      answerButtons.forEach(function (option) {
-        option.disabled = true;
+  answerOptions.innerHTML = "";
+
+  level.answers.forEach(function (answer) {
+    const button = document.createElement("button");
+
+    button.className = "answer-option";
+    button.textContent = answer;
+
+    answerOptions.appendChild(button);
+  });
+
+  answerMessage.hidden = true;
+  answerMessage.textContent = "";
+
+  const oldNextButton = document.getElementById("nextLevelButton");
+
+  if (oldNextButton) {
+    oldNextButton.remove();
+  }
+}
+
+answerOptions.addEventListener("click", function (event) {
+  const button = event.target.closest(".answer-option");
+
+  if (!button || button.disabled) return;
+
+  const selectedAnswer = button.textContent.trim();
+  const level = levels[currentLevel];
+
+  if (selectedAnswer === level.correct) {
+
+    answerMessage.textContent = "CORRECT! YOU REMEMBER ♡";
+    answerMessage.style.color = "#b8ffd0";
+    answerMessage.hidden = false;
+
+    answerOptions.querySelectorAll("button").forEach(function (option) {
+      option.disabled = true;
+    });
+
+    progressFill.style.width =
+      `${((currentLevel + 1) / levels.length) * 100}%`;
+
+    if (currentLevel < levels.length - 1) {
+
+      const nextButton = document.createElement("button");
+
+      nextButton.id = "nextLevelButton";
+      nextButton.className = "answer-option";
+      nextButton.textContent = "NEXT LEVEL →";
+
+      answerMessage.insertAdjacentElement("afterend", nextButton);
+
+      nextButton.addEventListener("click", function () {
+
+        questionCard.animate(
+          [{ opacity: 1 }, { opacity: 0 }],
+          { duration: 500, fill: "forwards" }
+        ).onfinish = function () {
+
+          currentLevel++;
+          loadLevel();
+
+          questionCard.animate(
+            [{ opacity: 0 }, { opacity: 1 }],
+            { duration: 700, fill: "forwards" }
+          );
+        };
       });
 
     } else {
-      answerMessage.textContent = "THINK HARDER, JOJO!";
-      answerMessage.hidden = false;
-      answerMessage.style.color = "#ffd0d0";
+      answerMessage.textContent = "YOU DID IT! ALL LEVELS COMPLETED! ♡";
     }
 
-  });
+  } else {
+
+    answerMessage.textContent = "THINK HARDER, JOJO!";
+    answerMessage.style.color = "#ffd0d0";
+    answerMessage.hidden = false;
+  }
 });
