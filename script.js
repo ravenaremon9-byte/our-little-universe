@@ -326,3 +326,18 @@ answerMessage.addEventListener("click", function (event) {
     );
   });
 });
+// GO TO YOUR SURPRISE
+document.getElementById("goToSurprise").addEventListener("click", function () {
+  const gameScene = document.getElementById("gameScene");
+
+  gameScene.animate(
+    [{ opacity: 1 }, { opacity: 0 }],
+    {
+      duration: 1000,
+      easing: "ease-in-out",
+      fill: "forwards"
+    }
+  ).onfinish = function () {
+    gameScene.hidden = true;
+  };
+});
