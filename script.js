@@ -290,3 +290,39 @@ answerOptions.addEventListener("click", function (event) {
     answerMessage.hidden = false;
   }
 });
+// FINISH THE GAME
+answerMessage.addEventListener("click", function (event) {
+  if (event.target.id !== "finishGame") return;
+
+  const questionCard = document.querySelector(".question-card");
+  const gameHeader = document.querySelector(".game-header");
+  const missionProgress = document.querySelector(".mission-progress");
+  const winScreen = document.getElementById("winScreen");
+
+  const elementsToHide = [
+    questionCard,
+    gameHeader,
+    missionProgress
+  ];
+
+  Promise.all(
+    elementsToHide.map(function (element) {
+      return new Promise(function (resolve) {
+        element.animate(
+          [{ opacity: 1 }, { opacity: 0 }],
+          { duration: 800, easing: "ease-in-out", fill: "forwards" }
+        ).onfinish = function () {
+          element.hidden = true;
+          resolve();
+        };
+      });
+    })
+  ).then(function () {
+    winScreen.hidden = false;
+
+    winScreen.animate(
+      [{ opacity: 0 }, { opacity: 1 }],
+      { duration: 1200, easing: "ease-in-out" }
+    );
+  });
+});
