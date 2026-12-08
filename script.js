@@ -272,8 +272,15 @@ answerOptions.addEventListener("click", function (event) {
         };
       });
 
-    } else {
-      answerMessage.textContent = "YOU DID IT! ALL LEVELS COMPLETED! ♡";
+   } else {
+      answerMessage.textContent = "CORRECT! YOU REMEMBER ♡";
+
+      const finishButton = document.createElement("button");
+      finishButton.id = "finishGame";
+      finishButton.className = "answer-option";
+      finishButton.textContent = "FINISH GAME";
+
+      answerMessage.appendChild(finishButton);
     }
 
   } else {
