@@ -1164,17 +1164,18 @@ button:hover {
   opacity: 0;
   pointer-events: none;
 }
-/* HIDE GAME HEADER AND PROGRESS BEFORE START */
+/* GAME UI - CONTROL VISIBILITY */
 
-.game-header,
-.mission-progress {
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 1s ease, visibility 1s ease;
+#gameScene .game-header,
+#gameScene .mission-progress {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none;
 }
 
-.game-header.show-ui,
-.mission-progress.show-ui {
-  opacity: 1;
-  visibility: visible;
+#gameScene .game-header.show-ui,
+#gameScene .mission-progress.show-ui {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto;
 }
