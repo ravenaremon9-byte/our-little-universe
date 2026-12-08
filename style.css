@@ -1164,3 +1164,17 @@ button:hover {
   opacity: 0;
   pointer-events: none;
 }
+/* HIDE GAME HEADER AND PROGRESS BEFORE START */
+
+.game-header,
+.mission-progress {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+.game-header.show-ui,
+.mission-progress.show-ui {
+  opacity: 1;
+  visibility: visible;
+}
