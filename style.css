@@ -401,20 +401,37 @@ button:hover {
 #openEnvelope {
   margin-top: 15px;
 }
-.letter-paper,
-.letter-paper p,
-.letter-paper span {
-  color: #071A35 !important;
-  opacity: 1 !important;
-}
-.letter-envelope .letter-paper p {
-  color: #07152E !important;
-  -webkit-text-fill-color: #07152E !important;
-  opacity: 1 !important;
-  font-weight: 700 !important;
-  text-shadow: none !important;
+/* Letter text - original clean style */
+
+.letter-paper {
+  color: #111111 !important;
+  text-align: center;
+  font-family: 'Cormorant Garamond', serif;
 }
 
+.letter-paper h2 {
+  color: #111111 !important;
+  font-size: 20px !important;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  margin: 8px 0 10px;
+}
+
+.letter-paper p {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  line-height: 1.4;
+  text-align: center;
+  margin: 0;
+  text-shadow: none;
+}
+
+.letter-paper span {
+  color: #111111 !important;
+}
 /* GAME INTRO SCREEN */
 
 #gameIntro {
