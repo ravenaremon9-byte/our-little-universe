@@ -326,9 +326,11 @@ answerMessage.addEventListener("click", function (event) {
     );
   });
 });
+
 // GO TO YOUR SURPRISE
 document.getElementById("goToSurprise").addEventListener("click", function () {
   const gameScene = document.getElementById("gameScene");
+  const surpriseScene = document.getElementById("surpriseScene");
 
   gameScene.animate(
     [{ opacity: 1 }, { opacity: 0 }],
@@ -339,5 +341,16 @@ document.getElementById("goToSurprise").addEventListener("click", function () {
     }
   ).onfinish = function () {
     gameScene.hidden = true;
+    gameScene.style.opacity = "";
+
+    surpriseScene.hidden = false;
+
+    surpriseScene.animate(
+      [{ opacity: 0 }, { opacity: 1 }],
+      {
+        duration: 1200,
+        easing: "ease-in-out"
+      }
+    );
   };
 });
